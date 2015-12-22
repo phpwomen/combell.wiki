@@ -38,7 +38,7 @@ We brought forward the incomplete tasks and added a few others
 ##next meeting Dec 22nd:
 We will discuss work progress and whether or not we can transition to Sprint 1, or if we want to complete Sprint 0 tasks and begin Sprint 1 in the new year.
 
-###Sprint 0b: discuss how to set up the Wordpress site and decide what to do next.
+###Sprint 0b: discuss how to set up the WordPress site and decide what to do next.
 - [ ] draw out PHPWomen workflow (J)
       w/ Combell and Github
 - [ ] upgrade WP version
