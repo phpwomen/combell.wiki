@@ -27,7 +27,7 @@ We met over hangouts and checked on progress.
 
 We brought forward the incomplete tasks and added a few others
 
-###Sprint 0b: discuss how to set up the Wordpress site and decide what to do next.
+###Sprint 0b: discuss how to set up the WordPress site and decide what to do next.
 - [ ] draw out PHPWomen workflow (J)
       w/ Combell and Github
 - [ ] upgrade WP version
@@ -46,5 +46,5 @@ We will discuss work progress and whether or not we can transition to Sprint 1, 
 - [ ] webhooks
 - [ ] write up a bit about process/what we are doing and Why (E)
 
-###Sprint 1:  begin working on the wordpress site
+###Sprint 1:  begin working on the WordPress site
 What's next?
