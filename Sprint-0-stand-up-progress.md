@@ -79,4 +79,6 @@ We discussed what work remained from last meeting and what we need to begin Spri
 ###Sprint 1:  begin working on the WordPress site
 What's next?
 
-        The plan is to begin the new year with a dev site with webhooks set, and then people will be able to code on it.  Our next meeting is planned for January 7th.
+        The plan is to begin the new year with a dev site running on PHP7, updated WP, and LoveCraft theme with webhooks set
+        People will be able to code on it.  
+        Our next meeting is planned for January 7th.
