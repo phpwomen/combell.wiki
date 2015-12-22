@@ -44,7 +44,7 @@ We will discuss work progress and whether or not we can transition to Sprint 1, 
 - [ ] upgrade WP version
 - [ ] set a default theme
 - [ ] webhooks
-- [ ] write up a bit about process/what we are doing and Why (E)
+- [X] write up a bit about process/what we are doing and Why (E)
 
 ###Sprint 1:  begin working on the WordPress site
 What's next?
