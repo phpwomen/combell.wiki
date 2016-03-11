@@ -1,0 +1,24 @@
+We met via gitter on March 11 to see where things stood from the previous list.  Discussion/meeting minutes are in gitter.  I am going to summarize the action items here as best as I can:
+
+###Sprint 1: Catch up with that has been done and what remains to allow people to develop and contribute to the PHPWomen website
+- [ ] create `Contributing.md` (E)
+
+        Jenny described how the new workflow will work with the new Travis CI and `master` and `production` branches.
+        Emily will summarize this into a contributing file and submit it for review using a Pull Request for #20
+
+- [ ] in `README.md` update with local install/configuration instructions (E)
+
+        Emily will attempt to install locally, ask Jenny for help when stuck, and document her process.  Changes will also be made using the development workflow described and submitted for PR review 
+
+- [ ] upgrade WP version (J)
+
+        Jenny is going to confirm that this is done
+
+- [ ] set a default theme ([Lovecraft](https://wordpress.org/themes/lovecraft/) for now and mostly layout)
+
+- [X] webhooks (J)
+
+        We are pretty sure these were for the Travis integration which was helped along by @AndyJS.  Thanks, Andy!
+
+Still to be done is to review the notes and make sure I didn't miss other action items.  But I will do that when I begin documenting the `contributing.md`, since I can start at the top of the meeting then.
+
