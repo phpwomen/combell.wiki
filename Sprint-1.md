@@ -22,5 +22,5 @@ We met via gitter on March 11 to see where things stood from the previous list. 
 
 Still to be done is to review the notes and make sure I didn't miss other action items.  But I will do that when I begin documenting the `contributing.md`, since I can start at the top of the meeting then.
 
-- [ ] create google drive folder to share with the group (E)
+- [x] create google drive folder to share with the group (E)
 
