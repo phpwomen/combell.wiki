@@ -28,6 +28,6 @@ Still to be done is to review the notes and make sure I didn't miss other action
 
         Thamara suggested that we have Brazil and Portuguese domains and translate the website.  We agreed on the translation part, but referred her to Michelle and Lineke about the purchase of domains.  
 
-Prerequisites are: 
- - site content 
- - members willing to translate the site from English to Portuguese.
+        Prerequisites are: 
+         - site content 
+         - members willing to translate the site from English to Portuguese.
