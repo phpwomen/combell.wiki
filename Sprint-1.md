@@ -31,3 +31,8 @@ Still to be done is to review the notes and make sure I didn't miss other action
         Prerequisites are: 
          - site content 
          - members willing to translate the site from English to Portuguese.
+=====
+
+- [ ] site direction
+
+After the meeting we were able to get resources from Michelle, [here](https://docs.google.com/document/d/1qsKj_oa8YoT9ysnMUDtZ9U8DRMd48aCiGvGPVv_SteA) 
