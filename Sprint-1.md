@@ -1,3 +1,4 @@
+[![Join the chat at https://gitter.im/phpwomen/combell](https://badges.gitter.im/phpwomen/combell.svg)](https://gitter.im/phpwomen/combell?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)
 We met via gitter on March 11 to see where things stood from the previous list.  Discussion/meeting minutes are in gitter.  I am going to summarize the action items here as best as I can:
 
 ###Sprint 1: Catch up with that has been done and what remains to allow people to develop and contribute to the PHPWomen website
