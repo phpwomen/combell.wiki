@@ -8,9 +8,12 @@ We met via gitter on March 11 to see where things stood from the previous list. 
         Jenny described how the new workflow will work with the new Travis CI and `master` and `production` branches.
         Emily will summarize this into a contributing file and submit it for review using a Pull Request for #20
 
-- [ ] in `README.md` update with local install/configuration instructions (E)
+- [ ] `INSTALL.md` instructions to use VVV to run the website locally.   (D)
 
-        Emily will attempt to install locally, ask Jenny for help when stuck, and document her process.  Changes will also be made using the development workflow described and submitted for PR review 
+        update with local install/configuration instructions
+
+        Damiano will look at the configuration steps with VVV and document instructions.  This will make it easier for our contributors to get up and running more simply.  Emily and Jenny will help with this as needed.
+
 
 - [ ] upgrade WP version (J)
 
