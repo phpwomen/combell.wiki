@@ -3,7 +3,7 @@
 We met via gitter on March 11 to see where things stood from the previous list.  Discussion/meeting minutes are in gitter.  I am going to summarize the action items here as best as I can:
 
 ###Sprint 1: Catch up with that has been done and what remains to allow people to develop and contribute to the PHPWomen website
-- [ ] create `Contributing.md` (E)
+- [x] create `Contributing.md` (E)
 
         Jenny described how the new workflow will work with the new Travis CI and `master` and `production` branches.
         Emily will summarize this into a contributing file and submit it for review using a Pull Request for #20
